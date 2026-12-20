@@ -1,12 +1,12 @@
 {
- "bids_in_file": 87,
+ "bids_in_file": 78,
  "counts": {
-  "dropped_old": 0,
+  "dropped_old": 9,
   "emails": 0
  },
- "dhanbad_bids": 87,
- "last_run": "2026-12-20T19:04:41+05:30",
- "last_success": "2026-12-20T19:04:41+05:30",
+ "dhanbad_bids": 78,
+ "last_run": "2026-12-21T00:09:13+05:30",
+ "last_success": "2026-12-21T00:09:13+05:30",
  "ok": true,
  "problems": [],
  "source": "email"
