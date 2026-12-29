@@ -1,53 +1,6 @@
 {
  "bids": [
   {
-   "area": "IIT (ISM) Dhanbad",
-   "bid_no": "GEM/2026/B/8138909",
-   "bid_type": "Two-packet bid; total value wise evaluation; reverse auction (H1 elimination)",
-   "buyer": "IIT (ISM) Dhanbad",
-   "consignee": "Prof. Jeevesh Kumar, Electronics Engineering Department, IIT (ISM) Dhanbad, Jharkhand 826004",
-   "corrigendum": false,
-   "corrigendum_note": "",
-   "emd": "₹64,000",
-   "end_date": "2026-10-30",
-   "end_time": "17:00",
-   "est_value": "",
-   "first_seen": "2026-10-19",
-   "group": "IIT (ISM)",
-   "items": [
-    {
-     "delivery_days": "90",
-     "name": "Microscope",
-     "qty": "1",
-     "spec": "See buyer spec PDF",
-     "unit": "set"
-    }
-   ],
-   "links": [
-    {
-     "label": "Tenderlelo",
-     "url": "https://tenderlelo.com/tender/gem-2026-b-8138909/"
-    },
-    {
-     "label": "Tender247",
-     "url": "https://www.tender247.com/tender-details/supply-of-microscope-quantity-1-105137670?tesd=30-10-2026&city_id=2357&count=109"
-    }
-   ],
-   "local": true,
-   "ministry": "Ministry of Education",
-   "mse": "Complete exemption for MSEs and startups; MSE purchase preference, MII preference, Class-1/2 local supplier; no EMD exemption",
-   "office": "Deputy Registrar, Project Purchase Section, O/o Dean (R&D), 2nd Floor, iRH Building, IIT (ISM) Dhanbad, Jharkhand 826004",
-   "pdf_url": "https://bidplus.gem.gov.in/showbidDocument/10010012",
-   "start_date": "2026-10-09",
-   "start_time": "16:33",
-   "status_note": "",
-   "summary": "One microscope (spec in buyer PDF) for the Electronics Engineering Department, IIT (ISM) Dhanbad, within 90 days. EMD ₹64,000, performance guarantee 5% for 14 months, reverse auction applies.",
-   "t247_id": "105137670",
-   "title": "Microscope",
-   "total_qty": "1",
-   "updated": "2026-10-19"
-  },
-  {
    "area": "Chasnalla",
    "bid_no": "GEM/2026/B/8120553",
    "bid_type": "Two-packet bid; total value-wise evaluation (overall L1); reverse auction yes (H1 elimination)",
@@ -1728,5 +1681,5 @@
    "updated": "2026-10-19"
   }
  ],
- "generated_at": "2026-12-29T19:15:16+05:30"
+ "generated_at": "2026-12-30T02:53:05+05:30"
 }
