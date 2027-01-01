@@ -1,101 +1,6 @@
 {
  "bids": [
   {
-   "area": "Chasnalla",
-   "bid_no": "GEM/2026/B/8120553",
-   "bid_type": "Two-packet bid; total value-wise evaluation (overall L1); reverse auction yes (H1 elimination)",
-   "buyer": "SAIL Collieries Division",
-   "consignee": "Central Store, Chasnalla Colliery, Dhanbad, Jharkhand 828135",
-   "corrigendum": false,
-   "corrigendum_note": "",
-   "emd": "Nil",
-   "end_date": "2026-11-02",
-   "end_time": "16:00",
-   "est_value": "",
-   "first_seen": "2026-10-19",
-   "group": "SAIL Collieries",
-   "items": [
-    {
-     "delivery_days": "60",
-     "emd": "Nil",
-     "name": "Arc Flash Suit Kit",
-     "qty": "6",
-     "spec": "Arc rating ATPV 40 cal/cm2; sizes L, XL; multi-layer flame-resistant fabric, 18 oz/yd2 total weight; standards ASTM F1506/F2621, EN/IEC 61482-1-1, IEC 61482-2, NFPA 70E; listed makes Honeywell, 5YS, Arc Shield, Udyogi, Tara Lohia (TARAPRO), Balaji Industries; kit: arc flash coat and trousers (or coverall), hood, hard hat, visor/face shield, safety glasses, fabric gloves; dielectric boots optional",
-     "unit": "pieces"
-    }
-   ],
-   "links": [
-    {
-     "label": "Tenderlelo",
-     "url": "https://tenderlelo.com/tender/gem-2026-b-8120553/"
-    },
-    {
-     "label": "Tender247",
-     "url": "https://www.tender247.com/tender-details/supply-of-arc-flash-suit-kit-q2-quantity-105391347?tesd=02-11-2026&city_id=2357&count=7"
-    }
-   ],
-   "local": true,
-   "ministry": "Ministry of Steel",
-   "mse": "No MSE or startup exemption from experience/turnover; MSE purchase preference listed; EMD exemption listed; no MII preference",
-   "office": "SAIL Collieries Division, Chasnalla, Dhanbad, Jharkhand 828135",
-   "pdf_url": "https://bidplus.gem.gov.in/showbidDocument/9989499",
-   "start_date": "2026-10-17",
-   "start_time": "10:37",
-   "status_note": "",
-   "summary": "SAIL Collieries Division is buying 6 arc flash suit kits (ATPV 40 cal/cm2, sizes L/XL) for the Chasnalla Colliery central store, Dhanbad. Full delivery within 60 days of PO; reverse auction applies.",
-   "t247_id": "105391347",
-   "title": "Arc flash suit kit (Q2)",
-   "total_qty": "6",
-   "updated": "2026-10-19"
-  },
-  {
-   "area": "IIT (ISM) Dhanbad",
-   "bid_no": "GEM/2026/B/8137280",
-   "bid_type": "Two-packet bid; total value wise evaluation; reverse auction (H1 elimination)",
-   "buyer": "IIT (ISM) Dhanbad",
-   "consignee": "Head of Department, Department of Civil Engineering, IIT (ISM) Dhanbad, Jharkhand 826004",
-   "corrigendum": false,
-   "corrigendum_note": "",
-   "emd": "₹60,000",
-   "end_date": "2026-11-02",
-   "end_time": "16:00",
-   "est_value": "",
-   "first_seen": "2026-10-19",
-   "group": "IIT (ISM)",
-   "items": [
-    {
-     "delivery_days": "60",
-     "name": "Automatic Electromechanical Stainless-Steel Volume/Pressure Controller",
-     "qty": "1",
-     "spec": "See buyer spec PDF",
-     "unit": "set"
-    }
-   ],
-   "links": [
-    {
-     "label": "Tenderlelo",
-     "url": "https://tenderlelo.com/tender/gem-2026-b-8137280/"
-    },
-    {
-     "label": "Tender247",
-     "url": "https://www.tender247.com/tender-details/supply-of-automatic-electromechanical-105194205?tesd=02-11-2026&city_id=2357&count=98"
-    }
-   ],
-   "local": true,
-   "ministry": "Ministry of Education",
-   "mse": "Complete exemption for MSEs and startups; MSE purchase preference, MII preference, Class-1/2 local supplier; no EMD exemption",
-   "office": "Purchase and Stores, Administrative Block, IIT (ISM) Dhanbad, Jharkhand 826004",
-   "pdf_url": "https://bidplus.gem.gov.in/showbidDocument/10008175",
-   "start_date": "2026-10-12",
-   "start_time": "15:20",
-   "status_note": "",
-   "summary": "One automatic electromechanical stainless-steel volume/pressure controller for the Civil Engineering Department, IIT (ISM) Dhanbad, within 60 days. EMD ₹60,000; reverse auction applies.",
-   "t247_id": "105194205",
-   "title": "Automatic electromechanical stainless-steel volume/pressure controller",
-   "total_qty": "1",
-   "updated": "2026-10-19"
-  },
-  {
    "area": "IIT (ISM) Dhanbad",
    "bid_no": "GEM/2026/B/8063957",
    "bid_type": "Two-packet bid; total value-wise evaluation; reverse auction yes (H1 elimination)",
@@ -1681,5 +1586,5 @@
    "updated": "2026-10-19"
   }
  ],
- "generated_at": "2027-01-01T16:59:36+05:30"
+ "generated_at": "2027-01-02T01:38:32+05:30"
 }
